@@ -6,6 +6,14 @@ A digital menu and ordering board for restaurants and cafés. Big plates, one-ta
 
 DailySpecial is a showroom prototype for a restaurant that wants the table menu and the ordering flow to be the same object. A guest opens a link — from a QR on the table or from a listing — and sees today’s board. Filters sit at the top. A plate is the subject. An order is two or three taps.
 
+
+## Screenshots
+
+Desktop and mobile, compressed WebP.
+
+![Desktop](screenshots/desktop.webp)
+![Mobile](screenshots/mobile.webp)
+
 ---
 
 ## Who it is for

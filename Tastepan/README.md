@@ -6,6 +6,14 @@ A pantry and recommendation shop. Turn a ring of jars, open a dish, and leave wi
 
 Tastepan is a showroom prototype for a premium food retail or specialty pantry brand. It treats the shop as a physical counter: jars in a ring you can turn, a dish that opens like a plate, and a short recommendation that ends in a plan rather than a cart dump.
 
+
+## Screenshots
+
+Desktop and mobile, compressed WebP.
+
+![Desktop](screenshots/desktop.webp)
+![Mobile](screenshots/mobile.webp)
+
 ---
 
 ## Who it is for

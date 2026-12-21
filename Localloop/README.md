@@ -6,6 +6,14 @@ A neighborhood service marketplace. Find trusted help, see the price and the nex
 
 LocalLoop is a showroom prototype for local service businesses and the people who hire them. Plumbers, cleaners, walkers, tutors, handymen. The home is a stage with the neighborhood name, a search, and a film of trades. A profile shows the work, the price, and a short booking.
 
+
+## Screenshots
+
+Desktop and mobile, compressed WebP.
+
+![Desktop](screenshots/desktop.webp)
+![Mobile](screenshots/mobile.webp)
+
 ---
 
 ## Who it is for

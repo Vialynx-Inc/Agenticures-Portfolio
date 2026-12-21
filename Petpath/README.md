@@ -6,6 +6,14 @@ A pet care hub that opens like a small street. Walk to a door, meet the provider
 
 PetPath is a showroom prototype for pet services: walking, grooming, boarding, sitting, training, and vet check-ins. It is built to feel like a place you walk through, not a directory you scroll. A street, doors with names, a room behind a door, and a slip in the hand for the visit.
 
+
+## Screenshots
+
+Desktop and mobile, compressed WebP.
+
+![Desktop](screenshots/desktop.webp)
+![Mobile](screenshots/mobile.webp)
+
 ---
 
 ## Who it is for
